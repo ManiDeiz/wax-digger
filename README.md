@@ -23,6 +23,8 @@
   <a href="INSTALL.md">Install guide</a>
   &nbsp;·&nbsp;
   <a href="#good-to-know">Good to know</a>
+  &nbsp;·&nbsp;
+  <a href="https://manideiz.com/plugins/wax-digger/">Website</a>
 </p>
 
 ---
@@ -53,7 +55,7 @@ Wax Digger turns the MPC into a crate of records with no bottom. It runs on the 
 
 ## Install
 
-Easiest: with the **MANI DEÏZ HUB** plugin ([manideiz.github.io](https://manideiz.github.io)), touch *INSTALL* next to Wax Digger.
+Easiest: with the **MANI DEÏZ HUB** plugin ([manideiz.com/plugins](https://manideiz.com/plugins/)), touch *INSTALL* next to Wax Digger.
 By hand:
 
 1. Download **[WaxDigger.zip](download/WaxDigger.zip)** and unzip it.
@@ -83,6 +85,10 @@ The full guide, with every button, is in **[INSTALL.md](INSTALL.md)**.
 - Titles longer than 6 minutes and *full album* videos are left out on purpose.
 - **Something wrong?** See *Found a bug?* below: send the two small files `wax_log.txt` and `engine_log.txt` from the plugin folder on your drive,
   with one line saying what you did.
+
+## More free MPC plugins
+
+Wax Digger is one of the free plugins by Mani Deïz for the standalone Akai MPC (MPC Live III, XL, Live II, One, X, Key 37 / 61, Force). Its page: **[manideiz.com/plugins/wax-digger](https://manideiz.com/plugins/wax-digger/)** · all of them: **[manideiz.com/plugins](https://manideiz.com/plugins/)**, installed right from the MPC with the free Hub.
 
 ## Found a bug?
 
